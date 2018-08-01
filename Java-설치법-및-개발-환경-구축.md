@@ -37,11 +37,12 @@ public static void main(String[] arguments) {
 ```
 
 ## git 과 eclipse 연동하기(javascript 처럼 커맨드로 할 수 있는지 모르겠음)
-1. package explorer에서 프로젝트명 우클릭. team 탭에서 add to index클릭 (git add 와 같은기능, 처음에만 하는 것같음)
+1. 프로젝트명 우클릭 후 team -> share project -> Use or create ~~~ 체크 박스 체크 -> create repository 후 finish 하면 git init 완료
+2. package explorer에서 프로젝트명 우클릭. team 탭에서 add to index클릭 (git add 와 같은기능, 처음에만 하는 것같음)
 > 자신이 만든 github repo 주소 설정 및 username, password 입력이 필요함(처음에만)
-2. 다시 한번 프로젝트명 우클릭. team 탭에서 commit 클릭 (git commit 과 같은기능. 커밋 메시지 적어주어야함)
+3. 다시 한번 프로젝트명 우클릭. team 탭에서 commit 클릭 (git commit 과 같은기능. 커밋 메시지 적어주어야함)
 > ctrl + shift + 3(#)을 누르면 git staging 을 바로 켤 수 있음. 혹은 shift alt q q 누르면 여러 커맨드중 git staging 검색가능.  
-3. 화면아래 git staging 에서 push and commit 하면 githug repo에 변경사항 올라감.
+4. 화면아래 git staging 에서 push and commit 하면 githug repo에 변경사항 올라감.
 
 
 
